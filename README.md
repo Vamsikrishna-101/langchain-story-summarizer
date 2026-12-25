@@ -94,9 +94,9 @@ Required API credentials for your configured AI model
 
 1\. Clone the repository
 
-git clone https://github.com/Vamsikrishna-101/story-summarizer.git
+git clone https://github.com/Vamsikrishna-101/langchain-story-summarizer.git
 
-cd story-summarizer
+cd langchain-story-summarizer
 
 
 
@@ -126,7 +126,7 @@ pip install -r requirements.txt
 
 
 
-Configure the required API credentials in a local .env file. Never upload this file to GitHub.
+Configure the required API credentials in a local .env file as GOOGLE_API_KEY. Never upload this file to GitHub.
 
 
 
