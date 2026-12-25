@@ -377,3 +377,6 @@ footer {
     flex-direction: column;
   }
 }
+
+/* keep panel text easy to read */
+.panel-heading, .summary-result pre { text-align: left; }

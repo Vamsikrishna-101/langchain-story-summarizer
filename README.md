@@ -33,3 +33,6 @@ npm install
 npm run dev
 ```
 Open the address shown in the terminal.
+
+## Quick start on Windows
+Double-click `run.bat`.
